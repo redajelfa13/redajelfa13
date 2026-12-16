@@ -24,4 +24,4 @@ Looking for a 4–6 month PFE internship in data science or ML, starting Februar
 
 ### Tools
 
-Python, SQL, scikit-learn, LightGBM, PyTorch, pandas, Airflow, dbt, PostgreSQL, FastAPI, React, Docker
+Python, SQL, scikit-learn, LightGBM, PyTorch, pandas, Airflow, dbt, Snowflake, Power BI, PostgreSQL, FastAPI, React, Docker
