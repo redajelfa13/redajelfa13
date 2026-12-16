@@ -8,6 +8,8 @@ Looking for a 4–6 month PFE internship in data science or ML, starting Februar
 
 ### Projects
 
+- [vericlaim](https://github.com/redajelfa13/vericlaim) – insurance claim triage and fraud detection, built for AXA HackShield 2026 with Marwa Hanini. Live demo: https://redajelfa13.github.io/vericlaim/
+- [streampulse](https://github.com/redajelfa13/streampulse) – ELT pipeline: PostgreSQL → Airflow → S3 → Snowflake → dbt (34 data tests) → Power BI, built with Marwa Hanini
 - [solar-irradiance-forecasting](https://github.com/redajelfa13/solar-irradiance-forecasting) – irradiance forecasts for five Saudi cities, plus a second model that flags likely forecast errors 3 hours ahead
 - [banking-churn-prediction](https://github.com/redajelfa13/banking-churn-prediction) – churn pipeline built during my internship at Saham Bank, on synthetic data
 - [vision-guard](https://github.com/redajelfa13/vision-guard) – road sign, vehicle and pedestrian detection with YOLOv5
